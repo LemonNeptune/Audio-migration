@@ -1,2 +1,2 @@
 # Audio-migration
-This is Jaseci program made to copy audio files multiple times with a memory for 0 duplicates (even if the older files in destination folder have been deleted).
+A Jaseci-based audio file replication tool that tracks all previously processed files using persistent memory. The application ensures that each audio file is copied only once, preventing duplicates even when files are later removed from the destination directory.
